@@ -1,0 +1,5 @@
+ai-models
+ai-models-fourcastnetv2
+torch==2.5.*
+matplotlib
+cartopy
